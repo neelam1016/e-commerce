@@ -1,0 +1,45 @@
+# Node
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+debug.log
+
+# Runtime data
+pids
+*.pid
+*.pid.lock
+
+# Coverage and build
+coverage/
+dist/
+build/
+tmp/
+.out/
+
+# Dependency directories
+jspm_packages/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Optional: lockfiles if you don't want to commit them
+# package-lock.json
+# yarn.lock
+
+# Persisted DB files
+*.sqlite
+*.sqlite3
